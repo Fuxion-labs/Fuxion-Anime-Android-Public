@@ -1,9 +1,9 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "min_version": null,
-  "url": "https://github.com/Fuxion-labs/Fuxion-Anime-Android-Public/releases/download/v1.0.1/FuxionAnime1.0.1.apk",
-  "sha256": "7f6baf7a697405f9551ec88f6d4855ced194d016a905e73df8e2fda00fe50551",
-  "size": 78337335,
-  "notes": "Фикс бага языков/Translation fix",
-  "released": "2026-11-20"
+  "url": "https://github.com/Fuxion-labs/Fuxion-Anime-Android-Public/releases/download/v1.0.2/FuxionAnime1.0.2.apk",
+  "sha256": "5c2beb8c36d71f3b598f48f3ef22ee5b9698a9a32fd1c7d2526aeff1922efb24",
+  "size": 78484873,
+  "notes": "Большое обновление/Big Update",
+  "released": "2026-11-28"
 }
