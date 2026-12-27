@@ -1,9 +1,9 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "min_version": null,
-  "url": "https://github.com/Fuxion-labs/Fuxion-Anime-Android-Public/releases/download/v1.0.2/FuxionAnime1.0.2.apk",
-  "sha256": "5c2beb8c36d71f3b598f48f3ef22ee5b9698a9a32fd1c7d2526aeff1922efb24",
-  "size": 78484873,
-  "notes": "Большое обновление/Big Update",
-  "released": "2026-11-28"
+  "url": "https://github.com/Fuxion-labs/Fuxion-Anime-Android-Public/releases/download/v1.0.3/Fuxion-android-v1.0.3.apk",
+  "sha256": "bf54c4a7af3fbb5d716985c47bcc88acacfd52ddec4f36efaef925e178e0b439",
+  "size": 78911391,
+  "notes": "Большое зимнее обновление: единый Fuxion (Anime/Film/Hentai) со сменой темы и иконки, новый интерфейс, Watch Party, уведомления и подписки, Зимнее событие и подарок New Year 2027, каталоги Film/Hentai, Hentasis-диапазоны, плагины и repo.json, быстрый Premium, Discord и Lemmy.",
+  "released": "2026-12-27"
 }
